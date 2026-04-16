@@ -1,0 +1,15 @@
+{
+  "winner": "v1",
+  "scoreboard": {
+    "v1": {
+      "valid_runs": 0,
+      "total_missing": 36,
+      "runs": 3
+    },
+    "v2": {
+      "valid_runs": 0,
+      "total_missing": 36,
+      "runs": 3
+    }
+  }
+}

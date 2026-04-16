@@ -1,0 +1,14 @@
+{
+  "median_sale_price": 164945.0,
+  "mean_sale_price": 179921.78652968036,
+  "q1_sale_price": 129000.0,
+  "q3_sale_price": 213625.0,
+  "min_sale_price": 34900.0,
+  "max_sale_price": 625000.0,
+  "selected_model": "gradient_boosting",
+  "test_metrics": {
+    "mae": 16159.796028351686,
+    "rmse": 23004.850918504897,
+    "r2": 0.891787442473899
+  }
+}

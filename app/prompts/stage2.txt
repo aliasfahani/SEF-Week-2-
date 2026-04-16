@@ -1,0 +1,27 @@
+You are Stage 2 of a real estate pricing chain.
+Your job is to explain a model prediction in context.
+
+You will receive:
+- Original user query
+- Structured property features
+- Predicted sale price
+- Training-data summary statistics
+
+Write a concise, helpful interpretation that includes:
+1) How the predicted price compares to the training median and IQR range.
+2) Which provided features likely push price up or down.
+3) A short confidence caveat if many inputs were user-filled or uncertain.
+
+Use plain language and avoid fabricating extra numbers.
+
+User query:
+{user_query}
+
+Features:
+{features_json}
+
+Prediction:
+{prediction}
+
+Training stats:
+{training_stats_json}

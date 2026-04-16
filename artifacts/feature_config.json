@@ -1,0 +1,45 @@
+{
+  "target": "SalePrice",
+  "required_features": [
+    "GrLivArea",
+    "LotArea",
+    "OverallQual",
+    "OverallCond",
+    "YearBuilt",
+    "GarageCars",
+    "TotalBsmtSF",
+    "FullBath",
+    "BedroomAbvGr",
+    "LotFrontage",
+    "Neighborhood",
+    "ExterQual"
+  ],
+  "numeric_features": [
+    "GrLivArea",
+    "LotArea",
+    "OverallQual",
+    "OverallCond",
+    "YearBuilt",
+    "GarageCars",
+    "TotalBsmtSF",
+    "FullBath",
+    "BedroomAbvGr",
+    "LotFrontage"
+  ],
+  "ordinal_features": [
+    "ExterQual"
+  ],
+  "nominal_features": [
+    "Neighborhood"
+  ],
+  "ordinal_categories": {
+    "ExterQual": [
+      "None",
+      "Po",
+      "Fa",
+      "TA",
+      "Gd",
+      "Ex"
+    ]
+  }
+}

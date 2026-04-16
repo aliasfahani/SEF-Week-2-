@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+pydantic
+python-dotenv
+google-genai
+requests
